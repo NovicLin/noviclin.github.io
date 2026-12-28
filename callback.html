@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>授權成功</title>
+</head>
+<body>
+  <p>授權成功！請複製網址列或下方的 code 貼回給春吉</p>
+  <pre id="code"></pre>
+  <script>
+    document.getElementById("code").textContent = new URLSearchParams(location.search).get("code") || "";
+  </script>
+</body>
+</html>
